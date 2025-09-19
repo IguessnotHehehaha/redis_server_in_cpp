@@ -18,7 +18,7 @@ std::unordered_map<std::string, redis_func_type> cmd_map = {
     {"lrange", redis_lrange},
     {"save", redis_save},
     {"config", redis_config},
-    {"once", redis_once}
+    {"once", redis_quit}
 };
 
 redis_func_type get_redis_func(const std::string& cmd_name) {
@@ -274,8 +274,8 @@ cmd_ret_type redis_config(const std::vector<std::string>& req) {
     return redis_config_get(req);
 }
 
-cmd_ret_type redis_once(const std::vector<std::string>& req) {
-    if (req.empty() || req[0] != "once") {
+cmd_ret_type redis_quit(const std::vector<std::string>& req) {
+    if (req.empty() || req[0] != "quit") {
         throw RedisServerError("Bad Input");
     }
 

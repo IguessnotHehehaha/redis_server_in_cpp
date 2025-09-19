@@ -23,6 +23,6 @@ REDIS_CMD(rpush);
 REDIS_CMD(lrange);
 REDIS_CMD(save);
 REDIS_CMD(config);
-REDIS_CMD(once);
+REDIS_CMD(quit);
 
 redis_func_type get_redis_func(const std::string& cmd_name);
