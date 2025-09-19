@@ -18,7 +18,7 @@ std::unordered_map<std::string, redis_func_type> cmd_map = {
     {"lrange", redis_lrange},
     {"save", redis_save},
     {"config", redis_config},
-    {"once", redis_quit}
+    {"quit", redis_quit}
 };
 
 redis_func_type get_redis_func(const std::string& cmd_name) {
