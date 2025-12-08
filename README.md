@@ -1,4 +1,4 @@
-Redis server for Windows 11(yes), that works with redis-cli fork for windows.
+Redis server for windows, that works with WSL.
 Allows multiple users to connect to the different sockets.
 
 Impltemented commands:
