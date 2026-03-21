@@ -1,4 +1,4 @@
-Redis server for windows, that works with WSL.
+Redis server for windows.
 Allows multiple users to connect to the different sockets.
 
 Impltemented commands:
